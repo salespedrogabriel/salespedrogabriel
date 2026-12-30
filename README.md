@@ -37,8 +37,7 @@
 <details>
 <summary>Postgraduate Program in LLM &amp; Generative AI at PUC-Rio</summary>
 
-* **DPIA** *Demystifying AI Programming*: [Demystifying AI Programming](https://github.com/salespedrogabriel/DPIA-Demystifying-AI-Programming)
-* **PAI** *Image Processing and Analysis*: [Image Processing and Analysis](https://github.com/salespedrogabriel/PAI-Image-Processing-and-Analysis)
+* **PAI** *Image Processing and Analysis*: [Subsea Semantic Segmentation](https://github.com/salespedrogabriel/PAI-Image-Processing-and-Analysis)
 * **TDP** *Transforming Data into Insights*: [Transforming Data into Insights](https://github.com/salespedrogabriel/TDP-Transforming-Data-Into-Insights)
 
 </details>
