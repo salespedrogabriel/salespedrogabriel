@@ -23,12 +23,32 @@
 
 ## Repositories
 
-* Undergraduate Projects at PUC-Rio
+<details>
+<summary>Undergraduate Projects at PUC-Rio</summary>
 
-  * **INF1301** *Modular Programming*: [SAU PUC-Rio](https://github.com/salespedrogabriel/SAU-PUC-Rio)
-  * **ENG1448** *Digital Computing*: [Digital Computing Projects](https://github.com/salespedrogabriel/ENG1448-Digital-Computing)
-  * **INF1608** *Numerical Analysis*: [Numerical Analysis Projects](https://github.com/salespedrogabriel/INF1608-Numerical-Analysis)
-  * **ENG1133** *Undergraduate Thesis*: [Subsea One-Shot Classification](https://github.com/salespedrogabriel/Subsea-One-Shot-Classification)
-  * **ENG1419** *Microcontroller Programming*: [Singing & Dancing Robot](https://github.com/salespedrogabriel/Singing-Dancing-Robot)
+* **INF1301** *Modular Programming*: [SAU PUC-Rio](https://github.com/salespedrogabriel/SAU-PUC-Rio)
+* **ENG1448** *Digital Computing*: [Digital Computing Projects](https://github.com/salespedrogabriel/ENG1448-Digital-Computing)
+* **INF1608** *Numerical Analysis*: [Numerical Analysis Projects](https://github.com/salespedrogabriel/INF1608-Numerical-Analysis)
+* **ENG1133** *Undergraduate Thesis*: [Subsea One-Shot Classification](https://github.com/salespedrogabriel/Subsea-One-Shot-Classification)
+* **ENG1419** *Microcontroller Programming*: [Singing & Dancing Robot](https://github.com/salespedrogabriel/Singing-Dancing-Robot)
+
+</details>
+
+<details>
+<summary>Postgraduate Program in LLM &amp; Generative AI</summary>
+
+* **DPIA** *Demystifying AI Programming*: [DPIA — Demystifying AI Programming](https://github.com/salespedrogabriel/DPIA-Demystifying-AI-Programming)
+* **PAI** *Image Processing and Analysis*: [PAI — Image Processing and Analysis](https://github.com/salespedrogabriel/PAI-Image-Processing-and-Analysis)
+* **TDP** *Transforming Data into Insights*: [TDP — Transforming Data into Insights](https://github.com/salespedrogabriel/TDP-Transforming-Data-Into-Insights)
+
+</details>
+
+<details>
+<summary>PUC-Rio Extension Courses</summary>
+
+* **AWS in Data Science**: [AWS in Data Science](https://github.com/salespedrogabriel/AWS-in-Data-Science)
+* **Quantum Machine Learning**: [Quantum Machine Learning](https://github.com/salespedrogabriel/Quantum-Machine-Learning)
+
+</details>
 
 *Due to the nature of my work, some of my projects are private and tied to employer confidentiality.*
