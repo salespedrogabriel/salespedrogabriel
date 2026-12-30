@@ -35,7 +35,7 @@
 </details>
 
 <details>
-<summary>Postgraduate Program in LLM &amp; Generative AI</summary>
+<summary>Postgraduate Program in LLM &amp; Generative AI at PUC-Rio</summary>
 
 * **DPIA** *Demystifying AI Programming*: [DPIA — Demystifying AI Programming](https://github.com/salespedrogabriel/DPIA-Demystifying-AI-Programming)
 * **PAI** *Image Processing and Analysis*: [PAI — Image Processing and Analysis](https://github.com/salespedrogabriel/PAI-Image-Processing-and-Analysis)
